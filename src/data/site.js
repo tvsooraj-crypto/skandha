@@ -3,7 +3,7 @@ export const business = {
   tagline: 'Comfort in Every Mile. Excellence in Every Journey.',
   whatsappNumbers: {
     india: '+91 9895239910',
-    uae: '+971 9567842490',
+    uae: '+91 9567842490',
   },
   address: 'Surabhi Nagar, Payyanur, Kerala, India',
   about: [

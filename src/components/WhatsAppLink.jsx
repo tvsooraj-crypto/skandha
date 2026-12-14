@@ -55,7 +55,7 @@ export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message
               <MessageCircle size={19} aria-hidden="true" />
             </a>
             <a href={buildWhatsAppUrl(enquiry, 'uae')} target="_blank" rel="noreferrer noopener" onClick={() => dialogRef.current?.close()}>
-              <span><strong>United Arab Emirates</strong><small>+971 9567842490</small></span>
+              <span><strong>United Arab Emirates</strong><small>+91 9567842490</small></span>
               <MessageCircle size={19} aria-hidden="true" />
             </a>
           </div>

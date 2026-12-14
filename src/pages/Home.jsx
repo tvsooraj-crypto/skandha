@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   ArrowRight,
@@ -6,45 +7,111 @@ import {
   CarFront,
   MapPin,
   MessageCircle,
+  Play,
   Route,
+  Square,
 } from 'lucide-react'
-import { business, destinations, homeDestinations, vehicles } from '../data/site.js'
+import { business, destinations, vehicles } from '../data/site.js'
 import WhatsAppLink from '../components/WhatsAppLink.jsx'
+
+const heroSlides = [
+  {
+    id: 'munnar',
+    image: destinations.find(destination => destination.id === 'munnar').image,
+    alt: destinations.find(destination => destination.id === 'munnar').alt,
+    eyebrow: 'KERALA HIGHLANDS · INDIA',
+    title: 'Redefining journeys.',
+    emphasis: 'Elevating experiences.',
+    description: 'A scenic way to explore Kerala tea country, forested highlands and quiet hill roads.',
+    place: 'Munnar',
+    region: 'Kerala, India',
+  },
+  {
+    id: 'alleppey',
+    image: destinations.find(destination => destination.id === 'alleppey').image,
+    alt: destinations.find(destination => destination.id === 'alleppey').alt,
+    eyebrow: 'BACKWATERS · KERALA',
+    title: 'Let the backwaters',
+    emphasis: 'set your pace.',
+    description: 'Take in Kerala’s famous canals, houseboats and waterfront villages at an unhurried pace.',
+    place: 'Alleppey',
+    region: 'Kerala, India',
+  },
+  {
+    id: 'hampi',
+    image: destinations.find(destination => destination.id === 'hampi').image,
+    alt: destinations.find(destination => destination.id === 'hampi').alt,
+    eyebrow: 'HERITAGE · KARNATAKA',
+    title: 'Travel through history.',
+    emphasis: 'Stay for the feeling.',
+    description: 'Discover Karnataka’s monumental temples, ancient streets and dramatic granite landscapes.',
+    place: 'Hampi',
+    region: 'Karnataka, India',
+  },
+]
 
 function DestinationCard({ destination, index }) {
   const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share itinerary and transportation options.'
   return (
     <article className="destination-card">
-      <Link to="/destinations" className="destination-image" aria-label={'Explore ' + destination.name + ' and other destinations'}>
-        <img src={destination.image} alt={destination.alt} loading="lazy" />
-        <span className="destination-number">0{index + 1}</span>
+      <Link to={'/destinations/' + destination.id} className="destination-card-details" aria-label={'View ' + destination.name + ' destination details'}>
+        <div className="destination-image">
+          <img src={destination.image} alt={destination.alt} loading="lazy" />
+          <span className="destination-number">{String(index + 1).padStart(2, '0')}</span>
+        </div>
+        <div className="destination-card-copy">
+          <span className="destination-state">{destination.state}</span>
+          <h3>{destination.name}</h3>
+          <p>{destination.description}</p>
+          <span className="destination-detail-link">Explore details <ArrowRight size={15} aria-hidden="true" /></span>
+        </div>
       </Link>
-      <div className="destination-card-copy">
-        <span className="destination-state">{destination.state}</span>
-        <h3>{destination.name}</h3>
-        <p>{destination.description}</p>
-        <WhatsAppLink className="text-link" message={message}>
-          Enquire about {destination.name}
-        </WhatsAppLink>
-      </div>
+      <WhatsAppLink className="text-link" message={message}>
+        Enquire about {destination.name}
+      </WhatsAppLink>
     </article>
   )
 }
 
 function Hero() {
+  const [activeSlideIndex, setActiveSlideIndex] = useState(0)
+  const [isPaused, setIsPaused] = useState(false)
+  const [isInteractionPaused, setIsInteractionPaused] = useState(false)
+  const activeSlide = heroSlides[activeSlideIndex]
+
+  useEffect(() => {
+    if (isPaused || isInteractionPaused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
+    const intervalId = window.setInterval(() => {
+      setActiveSlideIndex(index => (index + 1) % heroSlides.length)
+    }, 3000)
+    return () => window.clearInterval(intervalId)
+  }, [isPaused, isInteractionPaused])
+
   return (
-    <section className="hero" aria-labelledby="hero-title">
+    <section
+      className="hero"
+      aria-labelledby="hero-title"
+      aria-label="Featured journeys"
+      aria-roledescription="carousel"
+      onMouseEnter={() => setIsInteractionPaused(true)}
+      onMouseLeave={() => setIsInteractionPaused(false)}
+      onFocusCapture={() => setIsInteractionPaused(true)}
+      onBlurCapture={event => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setIsInteractionPaused(false)
+      }}
+    >
       <img
+        key={activeSlide.id}
         className="hero-photo"
-        src="/images/skandha-hero.webp"
-        alt="Misty green tea hills in Kerala’s Western Ghats"
-        fetchPriority="high"
+        src={activeSlide.image}
+        alt={activeSlide.alt}
+        fetchPriority={activeSlideIndex === 0 ? 'high' : 'auto'}
       />
-      <div className="hero-shade" />
-      <div className="hero-content container">
-        <span className="eyebrow hero-eyebrow"><i />PAYYANUR, KERALA · INDIA</span>
-        <h1 id="hero-title">Redefining journeys.<br /><em>Elevating experiences.</em></h1>
-        <p>Premium corporate travel management, executive transportation and bespoke journeys, thoughtfully planned around you.</p>
+      <div className="hero-shade" aria-hidden="true" />
+      <div className="hero-content container" key={activeSlide.id}>
+        <span className="eyebrow hero-eyebrow"><i />{activeSlide.eyebrow}</span>
+        <h1 id="hero-title">{activeSlide.title}<br /><em>{activeSlide.emphasis}</em></h1>
+        <p>{activeSlide.description}</p>
         <div className="button-row">
           <WhatsAppLink
             className="button button-gold"
@@ -56,11 +123,31 @@ function Hero() {
         </div>
         <div className="hero-note"><span className="hero-note-line" /><span>Comfort in Every Mile.<br /><strong>Excellence in Every Journey.</strong></span></div>
       </div>
-      <a className="hero-place" href="/#about"><MapPin size={17} aria-hidden="true" /><span>Rooted in Payyanur<br /><strong>Kerala, India</strong></span></a>
+      <div className="hero-place"><MapPin size={17} aria-hidden="true" /><span>{activeSlide.place}<br /><strong>{activeSlide.region}</strong></span></div>
+      <div className="hero-controls" role="group" aria-label="Banner controls">
+        <div className="hero-dots" role="group" aria-label="Choose a banner">
+          {heroSlides.map((slide, index) => (
+            <button
+              className={'hero-dot' + (activeSlideIndex === index ? ' is-active' : '')}
+              key={slide.id}
+              type="button"
+              aria-label={'Show banner ' + (index + 1) + ': ' + slide.place}
+              aria-current={activeSlideIndex === index ? 'true' : undefined}
+              onClick={() => setActiveSlideIndex(index)}
+            />
+          ))}
+        </div>
+        <button className="hero-control hero-play" type="button" aria-label={isPaused ? 'Start automatic banners' : 'Stop automatic banners'} onClick={() => {
+          setIsPaused(value => !value)
+          setIsInteractionPaused(false)
+        }}>
+          {isPaused ? <Play size={14} aria-hidden="true" /> : <Square size={12} aria-hidden="true" />}
+          <span>{isPaused ? 'Start' : 'Stop'}</span>
+        </button>
+      </div>
     </section>
   )
 }
-
 function AboutSection() {
   return (
     <section id="about" className="about-section section-space">
@@ -90,7 +177,6 @@ function AboutSection() {
 }
 
 function DestinationsSection() {
-  const featured = homeDestinations.map(id => destinations.find(destination => destination.id === id)).filter(Boolean)
   return (
     <section id="destinations" className="destinations-section section-space">
       <div className="container">
@@ -100,12 +186,12 @@ function DestinationsSection() {
             <h2>Find a place<br /><em>to feel away.</em></h2>
           </div>
           <div className="section-heading-side">
-            <p>From misty hill country to quiet backwaters and historic cities, explore thoughtfully planned journeys across South India.</p>
-            <Link to="/destinations" className="text-link">View all destinations <ArrowRight size={17} aria-hidden="true" /></Link>
+            <p>Ten beautiful destinations, with five each in Kerala and Karnataka. Open any card to explore that place in more detail.</p>
+            <Link to="/destinations" className="text-link">View destinations page <ArrowRight size={17} aria-hidden="true" /></Link>
           </div>
         </div>
         <div className="destinations-grid">
-          {featured.map((destination, index) => <DestinationCard key={destination.id} destination={destination} index={index} />)}
+          {destinations.map((destination, index) => <DestinationCard key={destination.id} destination={destination} index={index} />)}
         </div>
         <div className="destination-footnote"><span>5 destinations in Kerala</span><span className="footnote-dot" /><span>5 destinations in Karnataka</span><Link to="/destinations">See all ten <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
       </div>

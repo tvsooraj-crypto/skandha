@@ -27,3 +27,22 @@ These existing local images are illustrative supporting photography. Their sourc
 ## Fleet photography
 
 The fleet card images are landscape web-card versions made from vehicle photos supplied for the Skandha Holidays site: `innova-crysta.webp`, `force-traveller.webp`, `volkswagen-sedan.webp`, and `force-urbania.webp`.
+
+## Destination photos on the website
+
+The destination cards use real photographs served from the Unsplash image CDN. The source photo pages are listed below for reference.
+
+| Destination | Photographer | Original photo |
+| --- | --- | --- |
+| Munnar | Manoa Angelo | https://unsplash.com/photos/people-walking-by-munnar-tea-plantation-QcTIMyLWor0 |
+| Alleppey | Rishi Sreekar | https://unsplash.com/photos/a-house-boat-floating-on-top-of-a-river-eDCDtWFnR4s |
+| Wayanad | Hardik Monga | https://unsplash.com/photos/a-foggy-forest-with-palm-trees-and-a-dirt-road-GfFsbhNOW5c |
+| Thekkady | Prince Mathews | https://unsplash.com/photos/people-on-a-raft-in-a-serene-forest-river-akzcJk5Jf1w |
+| Fort Kochi | Manoa Angelo | https://unsplash.com/photos/chinese-fishing-nets-in-kochi-backwaters-nx8Mgj2E-sM |
+| Coorg | Ankitha Sangankal | https://unsplash.com/photos/a-tea-plantation-in-the-middle-of-the-afternoon-iu8RcqLVYi4 |
+| Mysuru | Chaitanya Rayampally | https://unsplash.com/photos/brown-and-white-concrete-building-under-blue-sky-during-daytime-wUKv2IN5w2U |
+| Hampi | Sandip Kalal | https://unsplash.com/photos/a-body-of-water-with-trees-and-a-tall-building-in-the-background-RDW1KretlY4 |
+| Chikkamagaluru | Umesh Soni | https://unsplash.com/photos/the-sun-shines-brightly-over-a-grassy-hill-CgQBRoZm34Y |
+| Gokarna | Junaid Rahim | https://unsplash.com/photos/a-view-of-the-ocean-from-a-beach-U1jc_wJxGTY |
+
+The destination images are requested as optimized, cropped renditions from each Unsplash source photo.

@@ -7,28 +7,30 @@ function PlaceCard({ destination, index }) {
   const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share suggested itinerary and vehicle options.'
   return (
     <article className="place-card">
-      <div className="place-image">
-        <img src={destination.image} alt={destination.alt} loading="lazy" />
-        <span className="place-number">0{index + 1}</span>
-      </div>
-      <div className="place-copy">
-        <span className="destination-state"><MapPin size={14} aria-hidden="true" />{destination.state}</span>
-        <h3>{destination.name}</h3>
-        <p>{destination.description}</p>
-        <WhatsAppLink className="button button-outline-dark" message={message}>
-          Enquire about {destination.name}
-        </WhatsAppLink>
-      </div>
+      <Link className="place-card-details" to={'/destinations/' + destination.id} aria-label={'View ' + destination.name + ' destination details'}>
+        <div className="place-image">
+          <img src={destination.image} alt={destination.alt} loading="lazy" />
+          <span className="place-number">{String(index + 1).padStart(2, '0')}</span>
+        </div>
+        <div className="place-copy">
+          <span className="destination-state"><MapPin size={14} aria-hidden="true" />{destination.state}</span>
+          <h3>{destination.name}</h3>
+          <p>{destination.description}</p>
+          <span className="place-details-link">See destination details <ArrowRight size={15} aria-hidden="true" /></span>
+        </div>
+      </Link>
+      <WhatsAppLink className="button button-outline-dark place-enquire" message={message}>
+        Enquire about {destination.name}
+      </WhatsAppLink>
     </article>
   )
 }
-
 export default function Destinations() {
   const states = ['Kerala', 'Karnataka']
   return (
     <>
       <section className="destinations-hero">
-        <img className="destinations-hero-photo" src="/images/skandha-hero.webp" alt="" aria-hidden="true" />
+        <img className="destinations-hero-photo" src={destinations.find(destination => destination.id === "munnar").image} alt="" aria-hidden="true" />
         <div className="destinations-hero-shade" />
         <div className="container destinations-hero-content">
           <Link to="/" className="back-link"><ArrowLeft size={16} aria-hidden="true" />Back home</Link>

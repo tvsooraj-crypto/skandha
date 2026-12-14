@@ -39,7 +39,7 @@ export default function DestinationDetail() {
             <ul>
               {destination.highlights.map(highlight => <li key={highlight}><ArrowRight size={16} aria-hidden="true" />{highlight}</li>)}
             </ul>
-            <Link className="text-link" to="/destinations">Explore all ten destinations <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link className="text-link" to="/destinations">Explore all twelve destinations <ArrowRight size={16} aria-hidden="true" /></Link>
           </div>
         </div>
       </section>

@@ -36,7 +36,7 @@ export default function Destinations() {
           <Link to="/" className="back-link"><ArrowLeft size={16} aria-hidden="true" />Back home</Link>
           <span className="eyebrow"><i />SOUTH INDIA, THOUGHTFULLY EXPLORED</span>
           <h1>Places to go.<br /><em>Journeys to remember.</em></h1>
-          <p>Explore five destinations in Kerala and five in Karnataka. Choose a place and tell us what kind of journey you have in mind.</p>
+          <p>Explore six destinations in Kerala and six in Karnataka. Choose a place and tell us what kind of journey you have in mind.</p>
           <a className="button button-gold" href="#kerala">Browse destinations <ArrowRight size={17} aria-hidden="true" /></a>
         </div>
       </section>

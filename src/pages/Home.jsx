@@ -186,14 +186,14 @@ function DestinationsSection() {
             <h2>Find a place<br /><em>to feel away.</em></h2>
           </div>
           <div className="section-heading-side">
-            <p>Ten beautiful destinations, with five each in Kerala and Karnataka. Open any card to explore that place in more detail.</p>
+            <p>Twelve beautiful destinations, with six each in Kerala and Karnataka. Open any card to explore that place in more detail.</p>
             <Link to="/destinations" className="text-link">View destinations page <ArrowRight size={17} aria-hidden="true" /></Link>
           </div>
         </div>
         <div className="destinations-grid">
           {destinations.map((destination, index) => <DestinationCard key={destination.id} destination={destination} index={index} />)}
         </div>
-        <div className="destination-footnote"><span>5 destinations in Kerala</span><span className="footnote-dot" /><span>5 destinations in Karnataka</span><Link to="/destinations">See all ten <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
+        <div className="destination-footnote"><span>6 destinations in Kerala</span><span className="footnote-dot" /><span>6 destinations in Karnataka</span><Link to="/destinations">See all twelve <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
       </div>
     </section>
   )

@@ -6,9 +6,7 @@ import {
   BriefcaseBusiness,
   CarFront,
   MapPin,
-  Play,
   Route,
-  Square,
 } from 'lucide-react'
 import { business, destinations, vehicles } from '../data/site.js'
 import WhatsAppLink from '../components/WhatsAppLink.jsx'
@@ -75,17 +73,15 @@ function DestinationCard({ destination, index }) {
 
 function Hero() {
   const [activeSlideIndex, setActiveSlideIndex] = useState(0)
-  const [isPaused, setIsPaused] = useState(false)
-  const [isInteractionPaused, setIsInteractionPaused] = useState(false)
   const activeSlide = heroSlides[activeSlideIndex]
 
   useEffect(() => {
-    if (isPaused || isInteractionPaused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
     const intervalId = window.setInterval(() => {
       setActiveSlideIndex(index => (index + 1) % heroSlides.length)
     }, 3000)
     return () => window.clearInterval(intervalId)
-  }, [isPaused, isInteractionPaused])
+  }, [])
 
   return (
     <section
@@ -93,12 +89,6 @@ function Hero() {
       aria-labelledby="hero-title"
       aria-label="Featured journeys"
       aria-roledescription="carousel"
-      onMouseEnter={() => setIsInteractionPaused(true)}
-      onMouseLeave={() => setIsInteractionPaused(false)}
-      onFocusCapture={() => setIsInteractionPaused(true)}
-      onBlurCapture={event => {
-        if (!event.currentTarget.contains(event.relatedTarget)) setIsInteractionPaused(false)
-      }}
     >
       <img
         key={activeSlide.id}
@@ -137,13 +127,6 @@ function Hero() {
             />
           ))}
         </div>
-        <button className="hero-control hero-play" type="button" aria-label={isPaused ? 'Start automatic banners' : 'Stop automatic banners'} onClick={() => {
-          setIsPaused(value => !value)
-          setIsInteractionPaused(false)
-        }}>
-          {isPaused ? <Play size={14} aria-hidden="true" /> : <Square size={12} aria-hidden="true" />}
-          <span>{isPaused ? 'Start' : 'Stop'}</span>
-        </button>
       </div>
     </section>
   )

@@ -6,13 +6,13 @@ import {
   BriefcaseBusiness,
   CarFront,
   MapPin,
-  MessageCircle,
   Play,
   Route,
   Square,
 } from 'lucide-react'
 import { business, destinations, vehicles } from '../data/site.js'
 import WhatsAppLink from '../components/WhatsAppLink.jsx'
+import WhatsAppIcon from '../components/WhatsAppIcon.jsx'
 
 const heroSlides = [
   {
@@ -261,7 +261,7 @@ function ContactSection() {
           <h3>Skandha Holidays</h3>
           <p>{business.address}</p>
           <span className="contact-divider" />
-          <span className="address-caption"><MessageCircle size={17} aria-hidden="true" />For travel enquiries, message us on WhatsApp.</span>
+          <span className="address-caption"><WhatsAppIcon size={17} />For travel enquiries, message us on WhatsApp.</span>
         </div>
       </div>
     </section>

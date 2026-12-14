@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import { MessageCircle, X } from 'lucide-react'
+import { X } from 'lucide-react'
 import { business } from '../data/site.js'
+import WhatsAppIcon from './WhatsAppIcon.jsx'
 
 export function buildWhatsAppUrl(message, region = 'india') {
   const number = business.whatsappNumbers[region]?.replace(/\D/g, '')
@@ -31,7 +32,7 @@ export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message
         }}
       >
         {children}
-        {icon && <MessageCircle size={18} aria-hidden="true" />}
+        {icon && <WhatsAppIcon size={18} />}
       </a>
       <dialog
         ref={dialogRef}
@@ -52,11 +53,11 @@ export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message
           <div className="whatsapp-region-options">
             <a href={buildWhatsAppUrl(enquiry, 'india')} target="_blank" rel="noreferrer noopener" onClick={() => dialogRef.current?.close()}>
               <span><strong>India</strong><small>+91 9895239910</small></span>
-              <MessageCircle size={19} aria-hidden="true" />
+              <WhatsAppIcon size={19} />
             </a>
             <a href={buildWhatsAppUrl(enquiry, 'uae')} target="_blank" rel="noreferrer noopener" onClick={() => dialogRef.current?.close()}>
               <span><strong>United Arab Emirates</strong><small>+91 9567842490</small></span>
-              <MessageCircle size={19} aria-hidden="true" />
+              <WhatsAppIcon size={19} />
             </a>
           </div>
         </div>

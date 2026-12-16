@@ -9,7 +9,7 @@ export function buildWhatsAppUrl(message, region = 'india') {
   return recipient + '?text=' + encodeURIComponent(message)
 }
 
-export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message, className = '', icon = true }) {
+export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message, className = '', icon = true, ariaLabel }) {
   const enquiry = message || 'Hello Skandha Holidays, I would like to enquire about your travel services.'
   const [isChooserOpen, setIsChooserOpen] = useState(false)
   const dialogRef = useRef(null)
@@ -23,6 +23,7 @@ export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message
     <>
       <a
         className={className}
+        aria-label={ariaLabel}
         href={buildWhatsAppUrl(enquiry)}
         target="_blank"
         rel="noreferrer noopener"

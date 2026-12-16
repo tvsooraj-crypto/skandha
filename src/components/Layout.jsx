@@ -13,9 +13,11 @@ const navigation = [
 ]
 
 function Brand({ footer = false }) {
+  const logo = '/images/skanda-holidays-logo.png'
+
   return (
     <Link className={footer ? 'brand brand-footer' : 'brand'} to="/" aria-label="Skandha Holidays home">
-      <img src="/images/skandha-holidays-logo-transparent.png" alt="Skandha animex logo" />
+      <img src={logo} alt="Skanda Holidays logo" />
     </Link>
   )
 }
@@ -92,6 +94,19 @@ export default function Layout() {
             >
               Start a conversation
             </WhatsAppLink>
+            <section className="footer-affiliations" aria-labelledby="footer-affiliations-heading">
+              <h2 id="footer-affiliations-heading">Associated With</h2>
+              <div className="footer-affiliation-list">
+                <div className="footer-affiliation footer-affiliation-amritham">
+                  <img src="/images/amritham-logo.png" alt="Amritham" loading="lazy" />
+                  <span>Amritham Group of Companies</span>
+                </div>
+                <div className="footer-affiliation footer-affiliation-farm">
+                  <img src="/images/nandini-farms-logo.png" alt="Nandini Farms" loading="lazy" />
+                  <span>Nandini Farms</span>
+                </div>
+              </div>
+            </section>
           </div>
           <div className="footer-links-group">
             <h2>Explore</h2>
@@ -116,10 +131,18 @@ export default function Layout() {
 
       <WhatsAppLink
         className="floating-whatsapp"
+        children=""
+        ariaLabel="Open WhatsApp enquiry options"
         message="Hello Skandha Holidays, I would like to make a travel enquiry."
+      />
+      <button
+        className="floating-back-top"
+        type="button"
+        aria-label="Back to top"
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
       >
-        <span>Enquire</span>
-      </WhatsAppLink>
+        <ArrowUp size={20} aria-hidden="true" />
+      </button>
     </>
   )
 }

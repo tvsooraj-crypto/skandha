@@ -8,7 +8,7 @@ Travel business website for Skandha Holidays, with WhatsApp enquiries for Kerala
 npm.cmd run dev
 ```
 
-Update `business.whatsapp` in `src/data/site.js` with the business number in international format before publishing. Destination and vehicle enquiry messages include the selected item.
+Update `business.whatsappNumbers` in `src/data/site.js` with the business numbers in international format before publishing. Destination and vehicle enquiry messages include the selected item.
 
 ## Search visibility
 

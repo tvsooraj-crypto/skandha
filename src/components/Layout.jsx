@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import { ArrowUp, MapPin, Menu, X } from 'lucide-react'
 import { business } from '../data/site.js'
+import { updateSeo } from '../lib/seo.js'
 import WhatsAppLink from './WhatsAppLink.jsx'
 
 const navigation = [
@@ -27,8 +28,7 @@ export default function Layout() {
   const location = useLocation()
 
   useEffect(() => {
-    const isDestinations = location.pathname.startsWith('/destinations')
-    document.title = (isDestinations ? 'Kerala & Karnataka Destinations' : business.tagline) + ' | ' + business.name
+    updateSeo(location.pathname)
     if (location.hash) {
       window.setTimeout(() => document.querySelector(location.hash)?.scrollIntoView({ behavior: 'smooth' }), 50)
     }

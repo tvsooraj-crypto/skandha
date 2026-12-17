@@ -404,6 +404,12 @@ main:focus { outline: none; }
 .destination-highlights li { display: flex; align-items: flex-start; gap: 11px; color: var(--ink); font-size: 12px; line-height: 1.6; }
 .destination-highlights li svg { flex: 0 0 auto; margin-top: 2px; color: var(--leaf); }
 
+.travel-questions { background: #f8f7f2; }
+.travel-questions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.travel-question { padding: clamp(24px, 3vw, 36px); border: 1px solid var(--line); background: var(--white); }
+.travel-question h3 { color: var(--forest); font-family: var(--serif); font-size: clamp(24px, 2.4vw, 32px); font-weight: 600; line-height: 1.15; }
+.travel-question p { margin-top: 12px; font-size: 12px; line-height: 1.75; }
+
 .whatsapp-region-dialog { width: min(430px, calc(100% - 32px)); max-width: none; max-height: calc(100% - 32px); margin: auto; padding: 0; overflow: visible; border: 0; color: var(--ink); background: transparent; }
 .whatsapp-region-dialog::backdrop { background: rgba(8, 20, 14, .66); backdrop-filter: blur(3px); }
 .whatsapp-region-dialog-content { position: relative; padding: 34px; background: var(--white); box-shadow: 0 24px 70px rgba(0,0,0,.25); }
@@ -428,6 +434,7 @@ main:focus { outline: none; }
   .destination-detail-layout { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
+  .travel-questions-grid { grid-template-columns: 1fr; }
   .hero-controls { right: 16px; bottom: 16px; }
   .hero-dots { gap: 6px; }
   .hero-dot { width: 7px; height: 7px; }

@@ -223,6 +223,52 @@ function FleetSection() {
   )
 }
 
+const travelQuestions = [
+  {
+    question: 'Where is Skandha Holidays based?',
+    answer: 'We are based in Surabhi Nagar, Payyanur, Kerala, India.',
+  },
+  {
+    question: 'Which places can I explore?',
+    answer: 'Our destination guide features six places in Kerala and six in Karnataka, including Munnar, Alleppey, Coorg and Hampi. We plan journeys around your interests and dates.',
+  },
+  {
+    question: 'What vehicles can I enquire about?',
+    answer: 'Ask us about a Toyota Innova Crysta, Force Traveller, Volkswagen sedan or Force Urbania. Availability depends on your route and travel dates.',
+  },
+  {
+    question: 'How do I start planning a trip?',
+    answer: 'Send us your destination, travel dates, number of travellers and vehicle preference on WhatsApp. We will discuss an itinerary and transport options with you.',
+  },
+]
+
+function TravelQuestions() {
+  return (
+    <section className="travel-questions section-space" aria-labelledby="travel-questions-title">
+      <div className="container">
+        <div className="section-heading">
+          <div>
+            <span className="eyebrow"><i />TRAVEL QUESTIONS</span>
+            <h2 id="travel-questions-title">Good to know<br /><em>before you go.</em></h2>
+          </div>
+          <div className="section-heading-side">
+            <p>Quick answers about our location, destinations, vehicles and how to enquire.</p>
+            <Link className="text-link" to="/destinations/">Explore destinations <ArrowRight size={16} aria-hidden="true" /></Link>
+          </div>
+        </div>
+        <div className="travel-questions-grid">
+          {travelQuestions.map(({ question, answer }) => (
+            <article className="travel-question" key={question}>
+              <h3>{question}</h3>
+              <p>{answer}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function ContactSection() {
   return (
     <section id="contact" className="contact-section section-space">
@@ -258,6 +304,7 @@ export default function Home() {
       <AboutSection />
       <DestinationsSection />
       <FleetSection />
+      <TravelQuestions />
       <ContactSection />
     </>
   )

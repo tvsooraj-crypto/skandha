@@ -8,7 +8,7 @@ import WhatsAppLink from './WhatsAppLink.jsx'
 const navigation = [
   { href: '/', label: 'Home' },
   { href: '/#about', label: 'About' },
-  { href: '/destinations', label: 'Destinations' },
+  { href: '/destinations/', label: 'Destinations' },
   { href: '/#fleet', label: 'Vehicles' },
   { href: '/#contact', label: 'Contact' },
 ]

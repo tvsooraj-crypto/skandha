@@ -7,7 +7,7 @@ export default function DestinationDetail() {
   const { destinationId } = useParams()
   const destination = destinations.find(place => place.id === destinationId)
 
-  if (!destination) return <Navigate to="/destinations" replace />
+  if (!destination) return <Navigate to="/destinations/" replace />
 
   const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share a suggested itinerary and vehicle options.'
 
@@ -17,7 +17,7 @@ export default function DestinationDetail() {
         <img className="destination-detail-photo" src={destination.image} alt={destination.alt} />
         <div className="destination-detail-shade" />
         <div className="container destination-detail-heading">
-          <Link to="/destinations" className="back-link"><ArrowLeft size={16} aria-hidden="true" />All destinations</Link>
+          <Link to="/destinations/" className="back-link"><ArrowLeft size={16} aria-hidden="true" />All destinations</Link>
           <span className="eyebrow"><i /><MapPin size={14} aria-hidden="true" />{destination.state}, India</span>
           <h1>{destination.name}<em>.</em></h1>
           <p>{destination.description}</p>
@@ -39,7 +39,7 @@ export default function DestinationDetail() {
             <ul>
               {destination.highlights.map(highlight => <li key={highlight}><ArrowRight size={16} aria-hidden="true" />{highlight}</li>)}
             </ul>
-            <Link className="text-link" to="/destinations">Explore all twelve destinations <ArrowRight size={16} aria-hidden="true" /></Link>
+            <Link className="text-link" to="/destinations/">Explore all twelve destinations <ArrowRight size={16} aria-hidden="true" /></Link>
           </div>
         </div>
       </section>

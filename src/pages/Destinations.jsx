@@ -7,7 +7,7 @@ function PlaceCard({ destination, index }) {
   const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share suggested itinerary and vehicle options.'
   return (
     <article className="place-card">
-      <Link className="place-card-details" to={'/destinations/' + destination.id} aria-label={'View ' + destination.name + ' destination details'}>
+      <Link className="place-card-details" to={'/destinations/' + destination.id + '/'} aria-label={'View ' + destination.name + ' destination details'}>
         <div className="place-image">
           <img src={destination.image} alt={destination.alt} loading="lazy" />
           <span className="place-number">{String(index + 1).padStart(2, '0')}</span>

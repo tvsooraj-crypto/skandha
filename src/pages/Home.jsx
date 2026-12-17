@@ -52,7 +52,7 @@ function DestinationCard({ destination, index }) {
   const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share itinerary and transportation options.'
   return (
     <article className="destination-card">
-      <Link to={'/destinations/' + destination.id} className="destination-card-details" aria-label={'View ' + destination.name + ' destination details'}>
+      <Link to={'/destinations/' + destination.id + '/'} className="destination-card-details" aria-label={'View ' + destination.name + ' destination details'}>
         <div className="destination-image">
           <img src={destination.image} alt={destination.alt} loading="lazy" />
           <span className="destination-number">{String(index + 1).padStart(2, '0')}</span>
@@ -109,7 +109,7 @@ function Hero() {
           >
             Enquire on WhatsApp
           </WhatsAppLink>
-          <Link className="button button-outline" to="/destinations">Explore destinations <ArrowUpRight size={18} aria-hidden="true" /></Link>
+          <Link className="button button-outline" to="/destinations/">Explore destinations <ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>
         <div className="hero-note"><span className="hero-note-line" /><span>Comfort in Every Mile.<br /><strong>Excellence in Every Journey.</strong></span></div>
       </div>
@@ -170,13 +170,13 @@ function DestinationsSection() {
           </div>
           <div className="section-heading-side">
             <p>Twelve beautiful destinations, with six each in Kerala and Karnataka. Open any card to explore that place in more detail.</p>
-            <Link to="/destinations" className="text-link">View destinations page <ArrowRight size={17} aria-hidden="true" /></Link>
+            <Link to="/destinations/" className="text-link">View destinations page <ArrowRight size={17} aria-hidden="true" /></Link>
           </div>
         </div>
         <div className="destinations-grid">
           {destinations.map((destination, index) => <DestinationCard key={destination.id} destination={destination} index={index} />)}
         </div>
-        <div className="destination-footnote"><span>6 destinations in Kerala</span><span className="footnote-dot" /><span>6 destinations in Karnataka</span><Link to="/destinations">See all twelve <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
+        <div className="destination-footnote"><span>6 destinations in Kerala</span><span className="footnote-dot" /><span>6 destinations in Karnataka</span><Link to="/destinations/">See all twelve <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
       </div>
     </section>
   )

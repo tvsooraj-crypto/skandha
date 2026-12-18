@@ -220,7 +220,6 @@ main:focus { outline: none; }
 .footer-affiliation { display: flex; max-width: 190px; flex-direction: column; align-items: flex-start; gap: 7px; }
 .footer-affiliation img { width: 145px; height: 52px; object-fit: contain; }
 .footer-affiliation span { color: rgba(234,240,233,.82); font-size: 9px; line-height: 1.45; }
-.footer-affiliation-farm img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; object-position: center 28%; }
 .footer-links-group, .footer-contact { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .footer-links-group h2, .footer-contact h2 { margin-bottom: 5px; color: white; font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .4px; }
 .footer-links-group > a { color: rgba(234,240,233,.74); font-size: 11px; }
@@ -313,11 +312,12 @@ main:focus { outline: none; }
   .service-pillars { grid-template-columns: 1fr; margin-top: 36px; }
   .service-pillars > div { padding: 14px 6px; font-size: 10px; }
   .service-pillars > div + div { border-top: 1px solid var(--line); border-left: 0; }
-  .destination-image { aspect-ratio: 1 / 1.08; }
-  .destination-card-copy { padding: 14px 13px; }
-  .destination-card h3 { font-size: 24px; }
-  .destination-card p { min-height: 75px; font-size: 10px; }
-  .destination-card .text-link { align-items: flex-start; font-size: 9px; }
+  .destinations-grid { grid-template-columns: 1fr; }
+  .destination-image { aspect-ratio: 1.45 / 1; }
+  .destination-card-copy { padding: 18px; }
+  .destination-card h3 { font-size: 28px; }
+  .destination-card p { min-height: 0; font-size: 11px; }
+  .destination-card .text-link { align-items: flex-start; font-size: 10px; }
   .destination-number { top: 9px; left: 9px; width: 27px; height: 27px; }
   .destination-footnote { gap: 7px; flex-wrap: wrap; font-size: 8px; }
   .destination-footnote a { margin-left: 6px; }
@@ -339,12 +339,6 @@ main:focus { outline: none; }
   .destination-state-section .section-heading h2 { font-size: 50px; }
   .destination-state-section .section-heading > p { max-width: 180px; font-size: 9px; }
   .places-grid { grid-template-columns: 1fr; gap: 14px; }
-  .place-card { display: grid; grid-template-columns: 40% minmax(0, 1fr); }
-  .place-image { height: 100%; min-height: 220px; }
-  .place-copy { display: flex; flex-direction: column; align-items: flex-start; padding: 15px 13px; }
-  .place-card h3 { font-size: 24px; }
-  .place-card p { min-height: 0; margin-top: 8px; font-size: 9px; line-height: 1.6; }
-  .place-card .button { margin-top: auto; padding: 9px 8px; font-size: 8px; }
   .place-number { top: 8px; left: 8px; width: 26px; height: 26px; }
   .destinations-cta-inner { align-items: flex-start; flex-direction: column; }
   .destinations-cta h2 { font-size: 40px; }
@@ -449,13 +443,12 @@ main:focus { outline: none; }
   .destination-detail-heading h1 { font-size: 60px; }
   .destination-detail-heading > p { font-size: 12px; }
   .destination-highlights { padding: 25px 21px; }
-  .place-card { display: flex; }
-  .place-card-details { display: grid; grid-template-columns: 40% minmax(0, 1fr); }
-  .place-image { height: 100%; min-height: 220px; }
-  .place-copy { display: flex; flex-direction: column; align-items: flex-start; padding: 15px 13px; }
-  .place-card h3 { font-size: 24px; }
-  .place-card p { min-height: 0; margin-top: 8px; font-size: 9px; line-height: 1.6; }
-  .place-card .button { min-height: 38px; margin: 12px; padding: 8px 10px; font-size: 9px; }
+  .place-card-details { display: block; }
+  .place-image { height: auto; aspect-ratio: 1.45 / 1; }
+  .place-copy { padding: 18px; }
+  .place-card h3 { font-size: 28px; }
+  .place-card p { min-height: 0; margin-top: 8px; font-size: 11px; line-height: 1.6; }
+  .place-card .button { min-height: 40px; margin: 0 18px 18px; padding: 9px 12px; font-size: 10px; }
   .whatsapp-region-dialog-content { padding: 30px 23px 24px; }
   .whatsapp-region-dialog h2 { font-size: 35px; }
 }

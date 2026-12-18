@@ -101,10 +101,6 @@ export default function Layout() {
                   <img src="/images/amritham-logo.png" alt="Amritham" loading="lazy" />
                   <span>Amritham Group of Companies</span>
                 </div>
-                <div className="footer-affiliation footer-affiliation-farm">
-                  <img src="/images/nandini-farms-logo.png" alt="Nandini Farms" loading="lazy" />
-                  <span>Nandini Farms</span>
-                </div>
               </div>
             </section>
           </div>

@@ -4,7 +4,7 @@ import { destinations } from '../data/site.js'
 import WhatsAppLink from '../components/WhatsAppLink.jsx'
 
 function PlaceCard({ destination, index }) {
-  const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share suggested itinerary and vehicle options.'
+  const message = 'Hello Skandaholidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share suggested itinerary and vehicle options.'
   return (
     <article className="place-card">
       <Link className="place-card-details" to={'/destinations/' + destination.id + '/'} aria-label={'View ' + destination.name + ' destination details'}>
@@ -65,7 +65,7 @@ export default function Destinations() {
       <section className="destinations-cta">
         <div className="container destinations-cta-inner">
           <div><span className="eyebrow"><i />MADE A SHORTLIST?</span><h2>Let’s shape the<br /><em>journey together.</em></h2></div>
-          <Link className="button button-gold" to="/#contact">Talk to Skandha Holidays <ArrowUpRight size={18} aria-hidden="true" /></Link>
+          <Link className="button button-gold" to="/#contact">Talk to Skandaholidays <ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>
       </section>
     </>

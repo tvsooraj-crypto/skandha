@@ -1,4 +1,4 @@
-# Skandha Holidays hero artwork
+# Skandaholidays hero artwork
 
 `public/images/skandha-hero.webp` is the locally optimized hero image for the home and destinations pages. It was generated with the built-in ImageGen tool as an illustrative Western Ghats landscape.
 

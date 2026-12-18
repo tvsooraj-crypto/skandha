@@ -17,7 +17,7 @@ export function updateSeo(pathname) {
   setMeta('name', 'description', page.description)
   setMeta('property', 'og:type', 'website')
   setMeta('property', 'og:locale', 'en_IN')
-  setMeta('property', 'og:site_name', 'Skandha Holidays')
+  setMeta('property', 'og:site_name', 'Skandaholidays')
   setMeta('property', 'og:title', page.title)
   setMeta('property', 'og:description', page.description)
   setMeta('property', 'og:url', url)

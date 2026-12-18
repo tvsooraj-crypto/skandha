@@ -1,5 +1,5 @@
 export const business = {
-  name: 'Skandha Holidays',
+  name: 'Skandaholidays',
   tagline: 'Comfort in Every Mile. Excellence in Every Journey.',
   whatsappNumbers: {
     india: '+91 9895239910',
@@ -7,10 +7,10 @@ export const business = {
   },
   address: 'Surabhi Nagar, Payyanur, Kerala, India',
   about: [
-    'Rooted in Surabhi Nagar, Payyanur, Kerala, India, Skandha Holidays was founded with a clear vision: to redefine the art of travel through exceptional service, thoughtfully curated journeys and uncompromising standards of excellence.',
+    'Rooted in Surabhi Nagar, Payyanur, Kerala, India, Skandaholidays was founded with a clear vision: to redefine the art of travel through exceptional service, thoughtfully curated journeys and uncompromising standards of excellence.',
     'We bring together premium corporate travel management, executive transportation and bespoke luxury travel experiences, catering to the expectations of discerning individuals, business leaders and international delegations.',
     'From coordinating seamless mobility for multinational corporate delegations to delivering exclusive leisure journeys, every experience is meticulously planned and professionally executed. Our approach is defined by precision, discretion, comfort and an unwavering commitment to service excellence.',
-    'At Skandha Holidays, we believe that true luxury lies not merely in reaching a destination, but in the quality of every moment along the way. Built on trust, reliability and lasting relationships, we strive to make every journey effortless, distinguished and memorable.',
+    'At Skandaholidays, we believe that true luxury lies not merely in reaching a destination, but in the quality of every moment along the way. Built on trust, reliability and lasting relationships, we strive to make every journey effortless, distinguished and memorable.',
   ],
 }
 
@@ -142,7 +142,7 @@ export const vehicles = [
     name: 'Toyota Innova Crysta',
     description: 'A comfortable choice for families, airport transfers and small-group journeys.',
     image: '/images/innova-crysta-skanda-holidays.webp',
-    alt: 'White Toyota Innova Crysta with Skanda Holidays livery',
+    alt: 'White Toyota Innova Crysta with Skandaholidays livery',
     features: ['Seating capacity: 7 ', 'Comfortable for family and small-group travel', 'Room for passengers and travel essentials', 'Well suited to longer intercity routes'],
   },
   {
@@ -150,7 +150,7 @@ export const vehicles = [
     name: 'Force Traveller',
     description: 'Bring your group together for sightseeing, events and multi-stop tours.',
     image: '/images/volkswagen-sedan.webp',
-    alt: 'White Force Traveller with Skandha Holidays livery among greenery',
+    alt: 'White Force Traveller with Skandaholidays livery among greenery',
     features: ['Seating capacity: 12 or 13 passengers plus driver ', 'Group travel in one vehicle', 'Convenient for shared itineraries', 'A comfortable way to cover longer routes'],
   },
   {
@@ -158,7 +158,7 @@ export const vehicles = [
     name: 'Volkswagen Sedan',
     description: 'Private, relaxed travel for business trips and point-to-point journeys.',
     image: '/images/volkswagen-sedan-skanda-holidays.webp',
-    alt: 'White Volkswagen sedan with Skanda Holidays livery and red ribbons',
+    alt: 'White Volkswagen sedan with Skandaholidays livery and red ribbons',
     features: ['Seating capacity: 4 seats', 'Suited to solo and small-party travel', 'Convenient for city and airport transfers', 'A private ride for business and leisure'],
   },
   {
@@ -166,7 +166,7 @@ export const vehicles = [
     name: 'Force Urbania',
     description: 'Spacious group travel for tours, company movements and family journeys.',
     image: '/images/force-urbania-skanda-holidays.webp',
-    alt: 'White Force Urbania with Skanda Holidays livery',
+    alt: 'White Force Urbania with Skandaholidays livery',
     features: ['Seating capacity: 17 ', 'Room for group itineraries', 'Keeps everyone together on the road', 'Suitable for longer tours and events'],
   },
 ]

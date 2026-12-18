@@ -1,6 +1,6 @@
-# Skandha Holidays
+# Skandaholidays
 
-Travel business website for Skandha Holidays, with WhatsApp enquiries for Kerala and Karnataka destinations and vehicle options.
+Travel business website for Skandaholidays, with WhatsApp enquiries for Kerala and Karnataka destinations and vehicle options.
 
 ## Local development
 

@@ -2,7 +2,7 @@
 
 ## Supplied brand mark
 
-`public/images/skandha-holidays-logo-transparent.png` is the logo supplied in the brief with its white background removed. The visible artwork and wording were retained. The logo file includes the word “animex”; the website’s business name is “Skandha Holidays”.
+`public/images/skandha-holidays-logo-transparent.png` is the logo supplied in the brief with its white background removed. The visible artwork and wording were retained. The logo file includes the word “animex”; the website’s business name is “Skandaholidays”.
 
 ## Generated destination photography
 
@@ -26,7 +26,7 @@ These existing local images are illustrative supporting photography. Their sourc
 
 ## Fleet photography
 
-The fleet card images are landscape web-card versions made from vehicle photos supplied for the Skandha Holidays site: `innova-crysta.webp`, `force-traveller.webp`, `volkswagen-sedan.webp`, and `force-urbania.webp`.
+The fleet card images are landscape web-card versions made from vehicle photos supplied for the Skandaholidays site: `innova-crysta.webp`, `force-traveller.webp`, `volkswagen-sedan.webp`, and `force-urbania.webp`.
 
 ## Destination photos on the website
 

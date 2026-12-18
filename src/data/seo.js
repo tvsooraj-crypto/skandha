@@ -5,20 +5,20 @@ export const siteOrigin = 'https://www.skandaholidays.net'
 export const seoPages = [
   {
     path: '/',
-    title: 'Skandha Holidays | Kerala & Karnataka Travel from Payyanur',
-    description: 'Plan private Kerala and Karnataka journeys with Skandha Holidays in Payyanur. Explore destinations, corporate travel and vehicles, then enquire on WhatsApp.',
+    title: 'Skandaholidays | Kerala & Karnataka Travel from Payyanur',
+    description: 'Plan private Kerala and Karnataka journeys with Skandaholidays in Payyanur. Explore destinations, corporate travel and vehicles, then enquire on WhatsApp.',
     image: '/images/skandha-hero.webp',
   },
   {
     path: '/destinations/',
-    title: 'Kerala & Karnataka Destinations | Skandha Holidays',
-    description: 'Explore 12 destinations in Kerala and Karnataka, from Munnar and Alleppey to Coorg and Hampi. Ask Skandha Holidays about a journey that suits you.',
+    title: 'Kerala & Karnataka Destinations | Skandaholidays',
+    description: 'Explore 12 destinations in Kerala and Karnataka, from Munnar and Alleppey to Coorg and Hampi. Ask Skandaholidays about a journey that suits you.',
     image: '/images/destinations/munnar.webp',
   },
   ...destinations.map(destination => ({
     path: `/destinations/${destination.id}/`,
-    title: `${destination.name}, ${destination.state} Travel Guide | Skandha Holidays`,
-    description: `${destination.description} Explore ${destination.name} highlights and enquire with Skandha Holidays about a private journey.`,
+    title: `${destination.name}, ${destination.state} Travel Guide | Skandaholidays`,
+    description: `${destination.description} Explore ${destination.name} highlights and enquire with Skandaholidays about a private journey.`,
     image: destination.image,
     destination,
   })),
@@ -45,7 +45,7 @@ export function pageStructuredData(page) {
       '@id': `${siteOrigin}/#business`,
       name: business.name,
       url: `${siteOrigin}/`,
-      logo: `${siteOrigin}/images/skandha-holidays-logo-transparent.png`,
+      logo: `${siteOrigin}/images/skanda-holidays-logo.png`,
       description: 'Travel planning, corporate travel and private transportation based in Payyanur, Kerala.',
       telephone: business.whatsappNumbers.india.replace(/\s/g, ''),
       address: {

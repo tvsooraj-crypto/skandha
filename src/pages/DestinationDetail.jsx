@@ -9,7 +9,7 @@ export default function DestinationDetail() {
 
   if (!destination) return <Navigate to="/destinations/" replace />
 
-  const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share a suggested itinerary and vehicle options.'
+  const message = 'Hello Skandaholidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share a suggested itinerary and vehicle options.'
 
   return (
     <>

@@ -10,7 +10,7 @@ export function buildWhatsAppUrl(message, region = 'india') {
 }
 
 export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message, className = '', icon = true, ariaLabel }) {
-  const enquiry = message || 'Hello Skandha Holidays, I would like to enquire about your travel services.'
+  const enquiry = message || 'Hello Skandaholidays, I would like to enquire about your travel services.'
   const [isChooserOpen, setIsChooserOpen] = useState(false)
   const dialogRef = useRef(null)
   const dialogTitleId = useId()
@@ -50,7 +50,7 @@ export default function WhatsAppLink({ children = 'Enquire on WhatsApp', message
           </button>
           <span className="eyebrow"><i />WHATSAPP ENQUIRY</span>
           <h2 id={dialogTitleId}>Choose a number</h2>
-          <p>Your enquiry message will be ready to send to the selected Skandha Holidays number.</p>
+          <p>Your enquiry message will be ready to send to the selected Skandaholidays number.</p>
           <div className="whatsapp-region-options">
             <a href={buildWhatsAppUrl(enquiry, 'india')} target="_blank" rel="noreferrer noopener" onClick={() => dialogRef.current?.close()}>
               <span><strong>India</strong><small>+91 9895239910</small></span>

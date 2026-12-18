@@ -49,7 +49,7 @@ const heroSlides = [
 ]
 
 function DestinationCard({ destination, index }) {
-  const message = 'Hello Skandha Holidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share itinerary and transportation options.'
+  const message = 'Hello Skandaholidays, I would like to enquire about a trip to ' + destination.name + ', ' + destination.state + '. Please share itinerary and transportation options.'
   return (
     <article className="destination-card">
       <Link to={'/destinations/' + destination.id + '/'} className="destination-card-details" aria-label={'View ' + destination.name + ' destination details'}>
@@ -105,7 +105,7 @@ function Hero() {
         <div className="button-row">
           <WhatsAppLink
             className="button button-gold"
-            message="Hello Skandha Holidays, I would like to discuss a travel enquiry."
+            message="Hello Skandaholidays, I would like to discuss a travel enquiry."
           >
             Enquire on WhatsApp
           </WhatsAppLink>
@@ -144,10 +144,10 @@ function AboutSection() {
           <div className="about-visual-mark"><Route size={25} strokeWidth={1.4} aria-hidden="true" /><span>Journeys<br />with care</span></div>
         </div>
         <div className="about-copy">
-          <span className="eyebrow"><i />ABOUT SKANDHA HOLIDAYS</span>
+          <span className="eyebrow"><i />ABOUT SKANDAHOLIDAYS</span>
           <h2>Redefining journeys.<br /><em>Elevating experiences.</em></h2>
           {business.about.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
-          <div className="about-signoff"><span>SKANDHA HOLIDAYS</span><strong>{business.tagline}</strong></div>
+          <div className="about-signoff"><span>SKANDAHOLIDAYS</span><strong>{business.tagline}</strong></div>
         </div>
       </div>
       <div className="container service-pillars" aria-label="Our travel services">
@@ -197,7 +197,7 @@ function FleetSection() {
         </div>
         <div className="fleet-grid">
           {vehicles.map((vehicle, index) => {
-            const message = 'Hello Skandha Holidays, I would like to enquire about booking the ' + vehicle.name + '. My trip details are: '
+            const message = 'Hello Skandaholidays, I would like to enquire about booking the ' + vehicle.name + '. My trip details are: '
             return (
               <article className="vehicle-card" key={vehicle.id}>
                 <div className="vehicle-image">
@@ -205,7 +205,7 @@ function FleetSection() {
                   <span className="vehicle-index">0{index + 1}</span>
                 </div>
                 <div className="vehicle-card-copy">
-                  <span className="vehicle-type">SKANDHA HOLIDAYS FLEET</span>
+                  <span className="vehicle-type">SKANDAHOLIDAYS FLEET</span>
                   <h3>{vehicle.name}</h3>
                   <p>{vehicle.description}</p>
                   <ul className="vehicle-features">
@@ -225,7 +225,7 @@ function FleetSection() {
 
 const travelQuestions = [
   {
-    question: 'Where is Skandha Holidays based?',
+    question: 'Where is Skandaholidays based?',
     answer: 'We are based in Surabhi Nagar, Payyanur, Kerala, India.',
   },
   {
@@ -279,7 +279,7 @@ function ContactSection() {
           <p>Tell us what you have in mind. We’ll start with your destination, dates and the way you want the journey to feel.</p>
           <WhatsAppLink
             className="button button-gold"
-            message="Hello Skandha Holidays, I would like to make a travel enquiry."
+            message="Hello Skandaholidays, I would like to make a travel enquiry."
           >
             Start a WhatsApp enquiry
           </WhatsAppLink>
@@ -287,7 +287,7 @@ function ContactSection() {
         <div className="contact-address">
           <span className="contact-icon"><MapPin size={24} aria-hidden="true" /></span>
           <span className="eyebrow">VISIT OR CONTACT US</span>
-          <h3>Skandha Holidays</h3>
+          <h3>Skandaholidays</h3>
           <p>{business.address}</p>
           <span className="contact-divider" />
           <span className="address-caption"><WhatsAppIcon size={17} />For travel enquiries, message us on WhatsApp.</span>

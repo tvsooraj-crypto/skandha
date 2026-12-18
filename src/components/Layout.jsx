@@ -17,8 +17,8 @@ function Brand({ footer = false }) {
   const logo = '/images/skanda-holidays-logo.png'
 
   return (
-    <Link className={footer ? 'brand brand-footer' : 'brand'} to="/" aria-label="Skandha Holidays home">
-      <img src={logo} alt="Skanda Holidays logo" />
+    <Link className={footer ? 'brand brand-footer' : 'brand'} to="/" aria-label="Skandaholidays home">
+      <img src={logo} alt="Skandaholidays logo" />
     </Link>
   )
 }
@@ -55,13 +55,13 @@ export default function Layout() {
             ))}
             <WhatsAppLink
               className="button button-primary mobile-nav-whatsapp"
-              message="Hello Skandha Holidays, I would like to make a travel enquiry."
+              message="Hello Skandaholidays, I would like to make a travel enquiry."
             />
           </nav>
           <div className="nav-actions">
             <WhatsAppLink
               className="button button-primary nav-whatsapp"
-              message="Hello Skandha Holidays, I would like to make a travel enquiry."
+              message="Hello Skandaholidays, I would like to make a travel enquiry."
             >
               Enquire on WhatsApp
             </WhatsAppLink>
@@ -90,7 +90,7 @@ export default function Layout() {
             <p>{business.tagline}</p>
             <WhatsAppLink
               className="footer-enquire"
-              message="Hello Skandha Holidays, I would like to make a travel enquiry."
+              message="Hello Skandaholidays, I would like to make a travel enquiry."
             >
               Start a conversation
             </WhatsAppLink>
@@ -117,7 +117,7 @@ export default function Layout() {
           <div className="footer-contact">
             <h2>Find us in Payyanur</h2>
             <p><MapPin size={18} aria-hidden="true" />{business.address}</p>
-            <WhatsAppLink message="Hello Skandha Holidays, I would like to ask about your travel services.">
+            <WhatsAppLink message="Hello Skandaholidays, I would like to ask about your travel services.">
               WhatsApp enquiry
             </WhatsAppLink>
           </div>
@@ -133,7 +133,7 @@ export default function Layout() {
         className="floating-whatsapp"
         children=""
         ariaLabel="Open WhatsApp enquiry options"
-        message="Hello Skandha Holidays, I would like to make a travel enquiry."
+        message="Hello Skandaholidays, I would like to make a travel enquiry."
       />
       <button
         className="floating-back-top"
